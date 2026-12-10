@@ -1,0 +1,18 @@
+npm_xyz: "058"
+syslog_server: "192.168.2.2"
+
+guardian:
+  poll_interval: 15
+  max_heal_attempts: 3
+
+router_policy:
+  loopback:
+    name: "Loopback58"
+    ip: "10.58.58.1"
+    mask: "255.255.255.255"
+    description: "PROTECTED_BY_GUARDIAN_058"
+
+switch_policy:
+  critical_vlan:
+    id: 558
+    name: "GUARDIAN_058"
