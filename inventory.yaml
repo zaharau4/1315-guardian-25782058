@@ -1,0 +1,28 @@
+all:
+  vars:
+    ansible_connection: ansible.netcommon.network_cli
+    ansible_network_os: cisco.ios.ios
+    ansible_user: zahara
+    ansible_password: zahara
+    ansible_become: yes
+    ansible_become_method: enable
+    ansible_become_password: zahara
+  children:
+    routers:
+      hosts:
+        R1:
+          ansible_host: 192.168.2.3
+    switches:
+      hosts:
+        CORE:
+          ansible_host: 192.168.2.9
+        S1:
+          ansible_host: 192.168.2.4
+        S2:
+          ansible_host: 192.168.2.5
+        S3:
+          ansible_host: 192.168.2.6
+        S4:
+          ansible_host: 192.168.2.7
+        S5:
+          ansible_host: 192.168.2.8
